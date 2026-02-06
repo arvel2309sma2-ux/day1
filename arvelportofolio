@@ -1,0 +1,53 @@
+import time
+
+class PortofolioArvel:
+    def __init__(self):
+        self.nama = "Arvel Rezkiano"
+        self.lahir = "1 Februari 2010"
+        self.sekolah = "SMA Prestasi Prima"
+        self.hobi = ["Coding", "Gaming", "Mempelajari Teknologi Baru"]
+        self.keahlian = ["Python Dasar", "Public Speaking", "Analisis Data"]
+
+    def tampilkan_profil(self):
+        print("="*40)
+        print(f"       PORTOFOLIO DIGITAL ARVEL       ")
+        print("="*40)
+        time.sleep(0.5)
+        print(f"👤 Nama Lengkap   : {self.nama}")
+        print(f"📅 Tanggal Lahir  : {self.lahir}")
+        print(f"🏫 Pendidikan     : {self.sekolah}")
+        print("-" * 40)
+        
+    def tampilkan_keahlian(self):
+        print("🚀 Keahlian & Skill:")
+        for skill in self.keahlian:
+            print(f"   - {skill}")
+        print("-" * 40)
+
+    def tampilkan_hobi(self):
+        print("🎨 Hobi & Minat:")
+        for h in self.hobi:
+            print(f"   - {h}")
+        print("-" * 40)
+
+    def sapaan(self):
+        # Menghitung umur secara otomatis (Asumsi tahun sekarang 2026)
+        tahun_sekarang = 2026
+        tahun_lahir = 2010
+        umur = tahun_sekarang - tahun_lahir
+        print(f"Halo! Saya {self.nama}. Saya berumur {umur} tahun.")
+        print("Saya adalah siswa di SMA Prestasi Prima yang siap menghadapi masa depan!")
+
+# Inisialisasi Program
+if __name__ == "__main__":
+    arvel = PortofolioArvel()
+    
+    # Menjalankan fungsi
+    arvel.tampilkan_profil()
+    time.sleep(1)
+    arvel.tampilkan_keahlian()
+    time.sleep(1)
+    arvel.tampilkan_hobi()
+    time.sleep(1)
+    arvel.sapaan()
+    print("="*40)
